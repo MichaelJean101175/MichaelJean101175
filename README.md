@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center">👋 Hi, I'm <strong>Michael Jean</strong></h1>
-<h3 align="center">SharePoint / Microsoft 365 Developer | Power Platform Architect | Cybersecurity Transition</h3>
+<h3 align="center">Software Engineer | C# .NET • React • Python | Microsoft 365 & Azure Solutions</h3>
 
 <p align="center">
   📍 Florida (Remote) • 📞 +1 404-665-7609  
