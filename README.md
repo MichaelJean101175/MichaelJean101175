@@ -11,7 +11,7 @@
   <br/>
   📧 <a href="mailto:USMCuser101175@gmail.com">USMCuser101175@gmail.com</a>  
   <br/>
-  🔗 <a href="[https://www.linkedin.com/in/michael-%E9%A0%88%20%E8%97%A4](https://www.linkedin.com/in/michael-%E9%A0%88%E8%97%A4/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BvKis0Mp7QXmzailRXnhorQ%3D%3D)">LinkedIn Profile</a>  
+  🔗 <a href="https://www.linkedin.com/in/michael-%E9%A0%88%E8%97%A4/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BvKis0Mp7QXmzailRXnhorQ%3D%3D)">LinkedIn Profile</a>  
 </p>
 
 ---
