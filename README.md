@@ -36,7 +36,7 @@ Passionate about building **secure**, **scalable**, **automation-driven** digita
 
 ### **Languages**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,cs,nodejs,powershell,sql" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,cs,sql" />
 </p>
 
 ### **Frameworks & Platforms**
@@ -71,13 +71,12 @@ Passionate about building **secure**, **scalable**, **automation-driven** digita
 # 🧠 Professional Summary
 
 - 12+ years enterprise development  
-- 15+ years SharePoint governance  
-- 140+ Power Automate workflows built  
-- 10+ SPFx enterprise components deployed  
-- 500+ employees trained across M365  
-- 80% manual work reduction via automation  
+- 15 years of SharePoint-related experience  
+- Built Power Automate workflows  
+- Deployed SPFx enterprise components  
+- Trained colleagues on Microsoft 365 tools  
+- Reduced manual work through automation  
 - Experience supporting Fortune 500 + DoD agencies  
-- Architected AI-powered Copilot + M365 integrations  
 
 ---
 
@@ -94,7 +93,7 @@ Passionate about building **secure**, **scalable**, **automation-driven** digita
 - Dataverse, SharePoint integration  
 
 ### **Backend / API**
-- C# / .NET, Node.js  
+- C# / .NET  
 - REST, Graph API, SharePoint REST  
 - SQL, T-SQL, indexing, performance  
 
@@ -106,15 +105,9 @@ Passionate about building **secure**, **scalable**, **automation-driven** digita
 
 ---
 
-# 📚 Certifications (Completed & In Progress)
+# 📚 Certifications
 
-- PL-900 • Power Platform Fundamentals  
-- PL-100 • App Maker Associate  
-- PL-200 • Functional Consultant  
-- PL-300 • Power BI Data Analyst  
-- PL-400 • Developer Associate  
-- PL-600 • Solution Architect Expert  
-- SC-900 • Security, Compliance & Identity *(in progress)*  
+- CompTIA Security+ CE (certified March 2, 2023; expires March 2, 2029)
 
 ---
 
@@ -141,7 +134,7 @@ Passionate about building **secure**, **scalable**, **automation-driven** digita
   </a>
 
   <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/michael">
+  <a href="https://www.linkedin.com/in/michael-%E9%A0%88%E8%97%A4">
     <img src="https://img.shields.io/badge/LinkedIn-Michael%20Jean-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
@@ -157,6 +150,7 @@ Passionate about building **secure**, **scalable**, **automation-driven** digita
 </p>
 
 <p align="center">
-  ⭐️ <strong>Thanks for visiting! Feel free to connect anytime.</strong>
-</p>
 
+  ⭐️ <strong>Thanks for visiting! Feel free to connect anytime.</strong>
+
+</p>
